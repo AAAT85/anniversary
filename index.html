@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <title>Happy Anniversary ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="hearts"></div>
+
+
+  <section class="hero">
+  <h1>Happy Anniversary ❤️</h1>
+  <p>7th February — Every moment with you is my favorite.</p>
+
+  <div class="hero-images">
+    <img src="images/hero1.jpeg" onclick="openLightbox(this)">
+    <img src="images/hero2.jpeg" onclick="openLightbox(this)">
+    <img src="images/hero3.jpeg" onclick="openLightbox(this)">
+  </div>
+</section>
+
+<section class="music">
+  <h2>Catchy Song 🎧</h2>
+
+  <iframe
+    style="border-radius:12px"
+    src="https://open.spotify.com/embed/track/1xOqGUkyxGQRdCvGpvWKmL"
+    width="360"
+    height="152"
+    frameborder="0"
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+    loading="lazy">
+  </iframe>
+</section>
+
+  <section class="story">
+  <h2>Our Firsts 💫</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <img src="images/first-message.jpeg" onclick="openLightbox(this)">
+      💬<br>
+      <strong>First Message</strong>
+      <p>When everything started… and I had no idea you’d become my world.</p>
+    </div>
+
+   <div class="card">
+  <img src="images/first-love-you.jpeg" onclick="openLightbox(this)">
+  💖<br>
+  <strong>First “I Love You”</strong>
+  <p>You said it first.</p>
+</div>
+
+
+    <div class="card">
+      <img src="images/first-date.jpeg" onclick="openLightbox(this)">
+      🌙<br>
+      <strong>First Date</strong>
+      <p>You were already my beeeeeeest friend.</p>
+    </div>
+
+    <div class="card">
+      <img src="images/first-love.jpeg" onclick="openLightbox(this)">
+      😈<br>
+      <strong>First 😈</strong>
+      <p>Crazy Recoil.</p>
+    </div>
+
+  </div>
+</section>
+<section class="letter">
+  <h2>A Letter For You 💙</h2>
+
+  <div class="letter-box">
+    <p>
+      I don’t know how a simple pasta turned into everything I ever wanted and I didn't even know it.
+    </p>
+
+    <p>
+      You have been so incredible ,it's beyond my imagination.Never thought a little monkey could be this special
+    </p>
+
+    <p>
+      Best decision of my life . Made my life worth living or whatever ig . bitch
+    </p>
+
+    <p>
+      I love you so so so so so so so much bandar.
+      <br>
+      Today. Tomorrow. Always.
+    </p>
+
+    <span class="signature">
+      — Atharv(Hottest,Funniest,Most Athletic) ❤️
+    </span>
+  </div>
+</section>
+<section class="surprise">
+  <button class="surprise-btn" onclick="openPopup()">
+    One Last Thing 💙
+  </button>
+</section>
+
+<!-- Valentine Popup -->
+<div id="popup-overlay">
+  <div class="popup">
+    <p class="popup-question">
+      Will you be my Valentine? 💘
+    </p>
+
+    <div class="valentine-buttons">
+      <button class="yes-btn" onclick="celebrateYes()">Yes 💖</button>
+      <button class="no-btn">No 😳</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<div id="lightbox" onclick="closeLightbox()">
+  <img id="lightbox-img">
+</div>
+
+
+</body>
+</html>
